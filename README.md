@@ -20,17 +20,18 @@
 
 - 스탠다드 구성: `programs.standard.composition`
 - 스탠다드 기간별 초진가: `programs.standard.prices` 아래 `4w` / `12w` / `24w`의 `amount` (할인은 `discount`)
-- 프리미엄 기간별 가격: `programs.premium.prices` 아래 `4w` / `12w` / `24w`의 `amount` — 지금은 `"가격 준비중"`입니다. 확정되면 그 글자만 바꾸면 됩니다.
+- 프리미엄 기간별 초진가: `programs.premium.prices` 아래 `4w` / `12w` / `24w`의 `amount` (할인은 `discount`)
 - 라인약침 가격: `lineYakchim.areas` 아래 각 부위의 `once`(1회)와 `pack`(10회)
 
 예시입니다.
 
 ```json
-"standard": {
+"premium": {
+  "priceKind": "초진가",
   "prices": {
-    "4w": { "label": "4주", "amount": "가격 준비중" },
-    "12w": { "label": "12주", "amount": "가격 준비중" },
-    "24w": { "label": "24주", "amount": "가격 준비중" }
+    "4w": { "label": "4주", "amount": "44만원" },
+    "12w": { "label": "12주", "amount": "111만원", "discount": "15%" },
+    "24w": { "label": "24주", "amount": "206만원", "discount": "21%" }
   }
 }
 ```

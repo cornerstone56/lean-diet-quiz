@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "title": "나에게 맞는 린다이어트 찾기 | 라온한의원"
+  },
+  "brand": {
+    "clinic": "라온한의원",
+    "phone": "042.721.0153",
+    "phoneTel": "0427210153"
+  },
+  "start": {
+    "title": "나에게 맞는<br>린다이어트 찾기",
+    "description": "약 1분이면 끝나요. 몇 가지 질문에 답하시면, 맞는 린다이어트 프로그램을 안내해 드려요.",
+    "button": "시작"
+  },
+  "nav": {
+    "back": "이전",
+    "next": "다음",
+    "restart": "처음부터 다시",
+    "progress": "{current} / {total}"
+  },
+  "questions": {
+    "weight": {
+      "text": "현재 체중을 입력해 주세요",
+      "unit": "kg",
+      "placeholder": "예: 70",
+      "invalid": "체중을 숫자로 입력해 주세요"
+    },
+    "period": {
+      "text": "원하는 감량 기간을 골라 주세요",
+      "options": {
+        "4w": "4주",
+        "12w": "12주",
+        "24w": "24주"
+      }
+    },
+    "areas": {
+      "text": "집중적으로 군살을 빼고 싶은 부위가 있나요?",
+      "hint": "여러 곳을 고를 수 있어요. 없으면 ‘없음’을 눌러 주세요.",
+      "none": "없음",
+      "options": {
+        "chin": "이중턱",
+        "arm": "팔뚝",
+        "thighAbdomen": "허벅지·복부"
+      }
+    },
+    "symptoms": {
+      "text": "몸에서 불편한 점이 있나요?",
+      "hint": "해당하는 것을 모두 골라 주세요. 없으면 ‘해당 없음’을 눌러 주세요.",
+      "none": "해당 없음",
+      "options": {
+        "digestion": "소화·변비",
+        "fatigue": "피로·붓기",
+        "sleep": "수면",
+        "stress": "스트레스·폭식",
+        "menstrual": "생리·갱년기",
+        "coldHeat": "냉증·열감"
+      }
+    },
+    "preference": {
+      "text": "어떤 다이어트를 원하세요?",
+      "options": {
+        "weightOnly": "체중 감량에만 집중하고 싶어요",
+        "careTogether": "몸의 다른 불편한 점들도 케어하며 다이어트하고 싶어요"
+      }
+    }
+  },
+  "estimate": {
+    "heading": "{weight}kg 기준 예상 감량",
+    "item": "{period} 약 {kg}kg ({percent})",
+    "note": "개인차가 있어요",
+    "resultLine": "{weight}kg 기준 {period}면 약 {kg}kg({percent}) 정도예요."
+  },
+  "result": {
+    "basedOn": "답변을 바탕으로",
+    "recommend": "“{name}”를<br>추천해 드려요",
+    "periodHeading": "선택한 기간",
+    "symptomsHeading": "프리미엄 맞춤탕약으로 이런 부분을 같이 봅니다",
+    "tapHint": "추천을 누르면 자세한 내용과 가격을 볼 수 있어요"
+  },
+  "programs": {
+    "standard": {
+      "name": "린다이어트 스탠다드",
+      "explain": "디톡스환과 다이어트환을 복용하는 프로그램이에요. 체중 감량에만 집중하고 싶은 분께 추천해요.",
+      "detailBody": "스탠다드는 디톡스환과 다이어트환을 복용하는 프로그램이에요. 체중 감량에만 집중하고 싶은 분께 맞아요.",
+      "prices": {
+        "4w": {
+          "label": "4주",
+          "amount": "24만원"
+        },
+        "12w": {
+          "label": "12주",
+          "amount": "54만원",
+          "discount": "25%"
+        },
+        "24w": {
+          "label": "24주",
+          "amount": "98만원",
+          "discount": "31%"
+        }
+      },
+      "composition": "디톡스환 7포 (1박스) + 다이어트환 주차별 21포 (1박스)",
+      "priceKind": "초진가"
+    },
+    "premium": {
+      "name": "린다이어트 프리미엄",
+      "explain": "다이어트 환에 매일 1포, 본인에게 맞는 맞춤탕약을 더해 불편한 점도 같이 살펴요.",
+      "detailBody": "프리미엄은 다이어트 환에 더해, 매일 1포씩 본인에게 맞는 맞춤탕약을 함께 복용하는 프로그램이에요. 체중 감량과 함께 불편한 점도 개선할 수 있어요.",
+      "prices": {
+        "4w": {
+          "label": "4주",
+          "amount": "가격 준비중"
+        },
+        "12w": {
+          "label": "12주",
+          "amount": "가격 준비중"
+        },
+        "24w": {
+          "label": "24주",
+          "amount": "가격 준비중"
+        }
+      },
+      "composition": "",
+      "priceKind": ""
+    }
+  },
+  "lineYakchim": {
+    "name": "라인약침",
+    "product": "ACUREX 라인약침",
+    "subtitle": "국소부위 지방분해",
+    "explain": "고르신 부위의 군살을 집중적으로 관리할 수 있어요.",
+    "features": [
+      "천연성분",
+      "통증 ZERO",
+      "5분 시술",
+      "NO 스테로이드"
+    ],
+    "pickedHeading": "고르신 부위",
+    "areas": {
+      "chin": {
+        "name": "이중턱",
+        "once": "1회 2cc 3만원",
+        "pack": "10회 20cc 정가 30만원에서 30% 할인해 21만원"
+      },
+      "arm": {
+        "name": "팔뚝",
+        "once": "1회 4cc 6만원",
+        "pack": "10회 40cc 정가 60만원에서 30% 할인해 42만원"
+      },
+      "thighAbdomen": {
+        "name": "허벅지·복부",
+        "once": "1회 6cc 9만원",
+        "pack": "10회 60cc 정가 90만원에서 30% 할인해 63만원"
+      }
+    },
+    "disclaimer": "프로그램 구성은 진료 및 상담 후 변경될 수 있으며, 이벤트 항목은 원내 상황에 따라 변경될 수 있습니다."
+  },
+  "badges": {
+    "recommended": "추천",
+    "added": "함께 추천",
+    "picked": "선택 부위"
+  },
+  "card": {
+    "detailHint": "자세히 보기"
+  },
+  "footer": {
+    "consult": "최종 프로그램은 진료 시 원장님과 상의해 결정해요",
+    "clinicLine": "라온한의원 042.721.0153"
+  },
+  "details": {
+    "pricesHeading": "가격",
+    "placeholderNote": "프리미엄 가격은 확정되면 src/texts.json의 programs.premium.prices 항목만 바꾸면 됩니다. 스탠다드 가격은 programs.standard.prices에 있습니다.",
+    "compositionHeading": "구성",
+    "comingSoon": "가격은 곧 안내할게요.",
+    "discountOff": "{discount} 할인"
+  }
+}

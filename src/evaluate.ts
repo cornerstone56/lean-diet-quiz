@@ -104,7 +104,8 @@ export function evaluate(answers: Answers): Evaluation {
   const symptoms = answers.symptoms ?? [];
   const areas = answers.areas ?? [];
   const carePreference = answers.preference === "careTogether";
-  const program: ProgramId = carePreference || symptoms.length >= 2 ? "premium" : "standard";
+  // 불편한 점을 1개 이상 고르거나(해당 없음 제외), 케어하며 다이어트하고 싶으면 프리미엄. 아니면 스탠다드.
+  const program: ProgramId = carePreference || symptoms.length >= 1 ? "premium" : "standard";
   const programCopy = texts.programs[program];
 
   const cards: ResultCard[] = [

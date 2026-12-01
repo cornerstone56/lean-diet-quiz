@@ -108,19 +108,21 @@
       "prices": {
         "4w": {
           "label": "4주",
-          "amount": "가격 준비중"
+          "amount": "44만원"
         },
         "12w": {
           "label": "12주",
-          "amount": "가격 준비중"
+          "amount": "111만원",
+          "discount": "15%"
         },
         "24w": {
           "label": "24주",
-          "amount": "가격 준비중"
+          "amount": "206만원",
+          "discount": "21%"
         }
       },
       "composition": "",
-      "priceKind": ""
+      "priceKind": "초진가"
     }
   },
   "lineYakchim": {
@@ -168,7 +170,7 @@
   },
   "details": {
     "pricesHeading": "가격",
-    "placeholderNote": "프리미엄 가격은 확정되면 src/texts.json의 programs.premium.prices 항목만 바꾸면 됩니다. 스탠다드 가격은 programs.standard.prices에 있습니다.",
+    "placeholderNote": "프리미엄 초진가는 src/texts.json의 programs.premium.prices 아래 4w / 12w / 24w의 amount(할인은 discount)에 있습니다. 스탠다드 가격은 programs.standard.prices에 있습니다.",
     "compositionHeading": "구성",
     "comingSoon": "가격은 곧 안내할게요.",
     "discountOff": "{discount} 할인"

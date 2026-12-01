@@ -937,7 +937,7 @@ function renderDetail(
                 </div>
               );
             })}
-            {detail === "premium" ? (
+            {PERIOD_IDS.some((id) => texts.programs[detail].prices[id].amount === "가격 준비중") ? (
               <p style={{ margin: 0, fontSize: 14, color: theme.text.secondary }}>{texts.details.comingSoon}</p>
             ) : null}
           </div>

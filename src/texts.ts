@@ -38,6 +38,7 @@ export type Texts = {
     periodHeading: string;
     symptomsHeading: string;
     tapHint: string;
+    premiumHint: string;
   };
   programs: Record<
     ProgramId,

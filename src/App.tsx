@@ -602,6 +602,11 @@ export default function App(): ReactNode {
             </div>
           </div>
         ) : null}
+        {result.program === "standard" && result.symptomLabels.length > 0 ? (
+          <p style={{ margin: 0, width: "100%", fontSize: 15, lineHeight: 1.55, color: BRAND_DARK, textAlign: "left" }}>
+            {fill(texts.result.premiumHint, { symptoms: result.symptomLabels.join(", ") })}
+          </p>
+        ) : null}
         <div style={{ width: "100%", display: "flex", flexDirection: "column", gap: 10 }}>
           <p style={{ margin: 0, fontSize: 15, color: theme.text.secondary, textAlign: "left" }}>
             <RichText text={texts.result.tapHint} />
